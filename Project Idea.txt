@@ -1,0 +1,141 @@
+1. “Gravity Switch Lab” (Physics Puzzle Platformer)
+💡 Concept
+
+You play as a test subject trapped in a futuristic lab where you can rotate gravity in 90° increments (up, down, left, right). The entire world rotates around you.
+
+🎯 Core Gameplay
+Press a key → the whole map rotates
+“Down” becomes whatever direction you choose
+You must navigate spikes, moving platforms, and laser traps
+🧠 Why it’s NOT generic
+
+Instead of moving the player…
+➡️ You rotate the entire world
+
+🛠️ Graphics Requirements Covered
+Transformation: rotation of the whole scene
+Sprites: player, traps, platforms
+Keyboard: gravity switching
+Menu: level select (Lab 1, Lab 2...)
+✨ Cool Extras
+Smooth rotation animation (not instant)
+Particle sparks when gravity changes
+Fake lighting: glow around lasers
+🌑 2. “Shadow Self” (Dual-Control Puzzle Game)
+💡 Concept
+
+You control a character AND their shadow—but they don’t always behave the same.
+
+🎯 Core Gameplay
+Player moves normally
+Shadow mimics movement but is affected by light sources
+You must align both to solve puzzles
+🧠 Unique Twist
+
+Light changes how the shadow behaves:
+
+Rotate light → shadow direction changes
+Block light → shadow disappears
+🛠️ Graphics Requirements Covered
+Transformation: scaling/stretching shadow based on light angle
+Sprites: player + shadow + environment
+Mouse/Keyboard: move + control light direction
+Menu: puzzle level selection
+✨ Cool Extras
+Soft shadow effect using alpha blending
+Moving light sources
+Shadow-only platforms
+🧬 3. “Cell Survival” (Microscopic World Game)
+💡 Concept
+
+You are a cell inside a body, fighting viruses and absorbing nutrients.
+
+🎯 Core Gameplay
+Move around a fluid environment
+Absorb smaller cells → grow
+Avoid bigger threats
+🧠 What makes it interesting
+
+Everything feels alive and organic:
+
+Objects pulse (scaling transformation)
+Movement is fluid, not rigid
+🛠️ Graphics Requirements Covered
+Transformation: scaling (cell growth), rotation (floating effect)
+Sprites: cells, viruses, particles
+Keyboard/Mouse: movement + boost
+Menu: start / difficulty
+✨ Cool Extras
+Particle system → bubbles, fluid motion
+Glow effect for “energy”
+Slight distortion shader (if using OpenGL)
+🧠 4. “Memory Collapse” (Glitch Puzzle Game)
+💡 Concept
+
+You explore a corrupted digital world where objects randomly change shape, position, or size.
+
+🎯 Core Gameplay
+Platforms shift unpredictably
+You must “memorize instability”
+Each level behaves differently every run
+🧠 Unique Mechanic
+
+The world is intentionally broken:
+
+Scaling bugs
+Rotation glitches
+Teleporting objects
+🛠️ Graphics Requirements Covered
+Transformation: random scaling, rotation, translation
+Sprites: glitch textures
+Keyboard: movement
+Menu: corrupted UI style
+✨ Cool Extras
+Screen flicker effects
+RGB split glitch effect
+Distorted sound
+🌊 5. “Tide Keeper” (Water Control Game)
+💡 Concept
+
+You control the sea level instead of a character.
+
+🎯 Core Gameplay
+Raise/lower water
+Help a small creature reach the goal
+Avoid drowning or traps
+🧠 Why it’s different
+
+You don’t control the player directly—
+➡️ You control the environment
+
+🛠️ Graphics Requirements Covered
+Transformation: vertical translation (water level)
+Sprites: character, terrain, water
+Keyboard: control tide
+Menu: level select
+✨ Cool Extras
+Water animation using sine waves
+Floating physics
+Light reflection on water
+🔥 6. “Orbit Escape” (Mini Solar System Game)
+💡 Concept
+
+You are a spaceship trying to escape a system of planets with gravity fields.
+
+🎯 Core Gameplay
+Planets pull you with gravity
+You must use momentum to escape
+Avoid crashing or getting stuck in orbit
+🧠 Unique Angle
+
+It’s not just animation—you play with orbital physics
+
+🛠️ Graphics Requirements Covered
+Transformation: circular motion, rotation
+Sprites: planets, ship
+Keyboard: thrust control
+Menu: start / difficulty
+✨ Cool Extras
+Particle trail behind ship
+Glow effect for stars
+Zoom in/out (scaling)

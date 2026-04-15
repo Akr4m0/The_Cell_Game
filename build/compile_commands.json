@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Background.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Background.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Background.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Background.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/BossCell.cpp.o -c /Users/akr4m/ComputerGraphPro/src/BossCell.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/BossCell.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/BossCell.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Camera.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Camera.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Camera.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Camera.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/CollisionSystem.cpp.o -c /Users/akr4m/ComputerGraphPro/src/CollisionSystem.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/CollisionSystem.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/CollisionSystem.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/DifficultySelectState.cpp.o -c /Users/akr4m/ComputerGraphPro/src/DifficultySelectState.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/DifficultySelectState.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/DifficultySelectState.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Entity.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Entity.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Entity.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Entity.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Game.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Game.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Game.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Game.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/GameOverState.cpp.o -c /Users/akr4m/ComputerGraphPro/src/GameOverState.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/GameOverState.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/GameOverState.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/HUD.cpp.o -c /Users/akr4m/ComputerGraphPro/src/HUD.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/HUD.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/HUD.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/MenuState.cpp.o -c /Users/akr4m/ComputerGraphPro/src/MenuState.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/MenuState.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/MenuState.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/NutrientCell.cpp.o -c /Users/akr4m/ComputerGraphPro/src/NutrientCell.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/NutrientCell.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/NutrientCell.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/ParticleSystem.cpp.o -c /Users/akr4m/ComputerGraphPro/src/ParticleSystem.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/ParticleSystem.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/ParticleSystem.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/PausedState.cpp.o -c /Users/akr4m/ComputerGraphPro/src/PausedState.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/PausedState.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/PausedState.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Player.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Player.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Player.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Player.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/PlayingState.cpp.o -c /Users/akr4m/ComputerGraphPro/src/PlayingState.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/PlayingState.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/PlayingState.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/RedBloodCell.cpp.o -c /Users/akr4m/ComputerGraphPro/src/RedBloodCell.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/RedBloodCell.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/RedBloodCell.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/Virus.cpp.o -c /Users/akr4m/ComputerGraphPro/src/Virus.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/Virus.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/Virus.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/WhiteBloodCell.cpp.o -c /Users/akr4m/ComputerGraphPro/src/WhiteBloodCell.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/WhiteBloodCell.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/WhiteBloodCell.cpp.o"
+},
+{
+  "directory": "/Users/akr4m/ComputerGraphPro/build",
+  "command": "/usr/bin/c++  -I/Users/akr4m/ComputerGraphPro/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/CellSurvival.dir/src/main.cpp.o -c /Users/akr4m/ComputerGraphPro/src/main.cpp",
+  "file": "/Users/akr4m/ComputerGraphPro/src/main.cpp",
+  "output": "CMakeFiles/CellSurvival.dir/src/main.cpp.o"
+}
+]
